@@ -1,7 +1,7 @@
 ### Liveries
 
 - [[Virgin Trains]]
-- [[Avanti]]
+- [[Avanti West Coast]]
 
 
 # Unit status
