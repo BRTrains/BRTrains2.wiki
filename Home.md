@@ -2,6 +2,8 @@ Welcome to the BRTrains2 wiki!
 
 This wiki exists to show the units and liveries (and unit-livery combinations) that exist within the set. You can browse by TOC (Train Operating Company), or find a unit to see what liveries it is provided in
 
+### [[Parameters]]
+
 # TOCs
 - [[Currently Active TOCs]]
 - [[All included TOCs]]
