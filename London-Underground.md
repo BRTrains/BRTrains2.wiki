@@ -3,7 +3,7 @@
 ## Deep Level
 - [[1938 Stock]]
 - [[1967 Stock]]
-- [[1986 Stock]] (Experimental)
+- [[1986 Stock]] (Experimental stock)
 - [[1992 Stock]]
 - [[1995 Stock]]
 - [[1996 Stock]]
