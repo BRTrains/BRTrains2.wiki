@@ -1,4 +1,4 @@
-TOCs active in the real world as of the latest release. If TOCs operate under multiple brands (eg Govia Thameslink, or WMR/LNWR), both are included in this list
+TOCs active in the real world as of the latest release. If TOCs operate under multiple brands (eg Govia Thameslink, or WMR/LNWR), both are included in this list, with the exception of Transport for London, which is grouped... yeah, don't ask me why, I never pretended to be consistent
 
 - [[Avanti West Coast]]
 - [[C2C]]
@@ -13,6 +13,7 @@ TOCs active in the real world as of the latest release. If TOCs operate under mu
 - [[Hull Trains]]
 - [[London and Northeastern Railway]] (LNER)
 - [[London and Northwestern Railway]] (LNWR)
+- [[Metrolink]]
 - [[Northern]]
 - [[Scotrail]]
 - [[South Western Railway]] (SWR)
@@ -21,5 +22,5 @@ TOCs active in the real world as of the latest release. If TOCs operate under mu
 - [[Thameslink]]
 - [[Transpennine Express]] (TPE)
 - [[Transport For Wales]] (TfW)
-- [[Transport For London]] (TfL)
+- [[Transport For London]] (TfL, including London Overground, London Underground, CrossRail)
 - [[West Midlands Railway]]
