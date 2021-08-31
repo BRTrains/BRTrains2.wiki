@@ -1,7 +1,7 @@
 ### Liveries
-- Virgin Trains
-- Virgin Trains "Flowing Silk"
-- Avanti
+- [[Virgin Trains]]
+- [[Virgin Trains "Flowing Silk"|Virgin Trains]]
+- [[Avanti West Coast]]
 
 
 ### Unit status
