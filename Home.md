@@ -14,4 +14,5 @@ Welcome to the BRTrains2 wiki!
 - [[Bi-mode Multiple Units]] (inc. tri-mode etc)
 
 # Other categories
+- [[London Underground]]
 - [[High speed units]
