@@ -17,7 +17,9 @@ All TOCs (Train Operating Companies) included in the set. Some operators (eg Gat
 - [[London and Northeastern Railway]] (LNER)
 - [[London and Northwestern Railway]] (LNWR)
 - [[Metrolink]]
-- [[Northern]]
+- [[Northern Trains]]
+- *[[Northern Rail]]*
+- *[[Northern Spirit]]*
 - [[Scotrail]]
 - [[South Western Railway]] (SWR)
 - [[Southeastern]]
@@ -26,4 +28,6 @@ All TOCs (Train Operating Companies) included in the set. Some operators (eg Gat
 - [[Transpennine Express]] (TPE)
 - [[Transport For Wales]] (TfW)
 - [[Transport For London]] (TfL, including London Overground, London Underground, CrossRail)
+- *[[Virgin Cross Country]]*
+- *[[Virgin West Coast]]*
 - [[West Midlands Railway]]
