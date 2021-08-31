@@ -10,7 +10,13 @@
 - [[2009 Stock]]
 
 ## Subsurface
-- [[A60 and A62 Stock]]
-- [[C69 and C77 Stock]]
-- [[D78 Stock]]
-- [[S7 and S8 Stock]]
+- [[A60 and A62 Stock]] ("A Stock")
+- [[C69 and C77 Stock]] ("C Stock")
+- [[D78 Stock]] ("D Stock")
+- [[S7 and S8 Stock]] ("S Stock")
+
+## Derived units
+Units derived from Tube Stock
+- [[Class 230]] DMU, derived from D Stock for [[Transport For Wales]] and [[London Northwestern Railway]]
+- [[Class 483]] Derived from 1938 Stock for [[South Western Railway]] (Island Line)
+- [[Class 484]] EMU, derived from D Stock for [[South Western Railway]] (Island Line)
