@@ -12,8 +12,8 @@
 - [[Class 350]] "Desiro"
 - [[Class 357]] "Electrostar"
 - [[Class 370]]
-- [[Class 373]]
-- [[Class 374]]
+- [[Class 373]] "Eurostar e300"
+- [[Class 374]] "Eurostar e320"
 - [[Class 375]] "Electrostar"
 - [[Class 376]] "Electrostar"
 - [[Class 377]] "Electrostar"
