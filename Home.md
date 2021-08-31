@@ -5,6 +5,7 @@ This wiki exists to show the units and liveries (and unit-livery combinations) t
 # TOCs
 - [[Currently Active TOCs]]
 - [[All included TOCs]]
+- [[British Rail regions and brands]]
 
 # Classes included
 - [[Steam Locomotives]]
