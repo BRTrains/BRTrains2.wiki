@@ -11,7 +11,7 @@
 - [[Class 345]] "Aventra"
 - [[Class 350]] "Desiro"
 - [[Class 357]] "Electrostar"
-- [[Class 370]]
+- [[Class 370]] "Advanced Passenger Train"
 - [[Class 373]] "Eurostar e300"
 - [[Class 374]] "Eurostar e320"
 - [[Class 375]] "Electrostar"
