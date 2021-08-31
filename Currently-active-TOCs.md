@@ -1,9 +1,25 @@
-TOCs active in the real world as of the latest release
+TOCs active in the real world as of the latest release. If TOCs operate under multiple brands (eg Govia Thameslink, or WMR/LNWR), both are included in this list
 
 - [[Avanti West Coast]]
 - [[C2C]]
-- [[CrossCountry]]
+- [[Caledonian Sleeper]]
+- [[Chiltern Railways]]
+- [[CrossCountry]] (XC)
+- [[East Midlands Railway]] (EMR)
+- [[Grand Central]] (GC)
+- [[Great Northern]]
+- [[Great Western Railway]] (GWR)
+- [[Greater Anglia]] (GA)
+- [[Hull Trains]]
+- [[London and Northeastern Railway]] (LNER)
+- [[London and Northwestern Railway]] (LNWR)
 - [[Northern]]
 - [[Scotrail]]
-- [[Transport For Wales]]
-- [[Transport For London]]
+- [[South Western Railway]] (SWR)
+- [[Southeastern]]
+- [[Southern]]
+- [[Thameslink]]
+- [[Transpennine Express]] (TPE)
+- [[Transport For Wales]] (TfW)
+- [[Transport For London]] (TfL)
+- [[West Midlands Railway]]
