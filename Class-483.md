@@ -1,1 +1,1 @@
-Derived from [[1938 stock]]
+Derived from [[London Underground]]'s [[1938 stock]]
