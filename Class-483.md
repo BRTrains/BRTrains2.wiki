@@ -1,0 +1,1 @@
+Derived from [[1938 stock]]
