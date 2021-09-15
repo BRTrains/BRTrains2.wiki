@@ -10,10 +10,10 @@
 - [[2009 Stock]]
 
 ## Subsurface
-- [[A60 and A62 Stock]] ("A Stock")
-- [[C69 and C77 Stock]] ("C Stock")
-- [[D78 Stock]] ("D Stock")
-- [[S7 and S8 Stock]] ("S Stock")
+- [[A60 and A62 Stock|A Stock]] ("A Stock")
+- [[C69 and C77 Stock|C Stock]] ("C Stock")
+- [[D78 Stock|D Stock]] ("D Stock")
+- [[S7 and S8 Stock|S Stock]] ("S Stock")
 
 ## Derived units
 Units derived from Tube Stock
