@@ -1,2 +1,3 @@
+- [[Class 756]] "FLIRT"
 - [[Class 769]] "Flex"
 - [[Class 802]]
