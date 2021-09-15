@@ -1,0 +1,1 @@
+Derived from [[London Underground]]'s [[D78 stock|D Stock]] 
